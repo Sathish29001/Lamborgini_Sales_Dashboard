@@ -28,14 +28,14 @@
 📈 Business Insights & Impact:
 
 🔍 Tactical Insights:
-     1. Target Defiance: Global operations successfully outpaced corporate forecasts, generating €3.20B against a €3.15B target, yielding an operating income of           €768M across 940 units sold.
-     2. Territory Dominance: EMEA stands as the largest revenue engine at 40.69%, closely followed by the Americas at 35.54%.
+     1. Target Defiance: Global operations successfully outpaced corporate forecasts, generating €3.20B against a €3.15B        target, yielding an operating income of €768M across 940 units sold.
+     2. Territory Dominance: EMEA stands as the largest revenue engine at 40.69%, closely followed by the Americas at            35.54%.
      3. Geographic Epicenter: The USA remains the undisputed largest individual country market for total revenue volume.
 
 ⚡ Bottom-Line Impact:
   
-   1. Smarter Logistics: Cross-referencing regional deliveries against active model lines lets logistics teams reroute vehicle inventory to high-demand                  territories instantly.
-   2. Quarterly Precision: Clear waterfall tracking lets financial officers isolate exactly which quarters drive the largest target increases, optimizing                production schedules.
+   1. Smarter Logistics: Cross-referencing regional deliveries against active model lines lets logistics teams reroute vehicle inventory to high-demand territories instantly.
+   2. Quarterly Precision: Clear waterfall tracking lets financial officers isolate exactly which quarters drive the largest target increases, optimizing production schedules.
 
  Screenshots/Demo:
  
