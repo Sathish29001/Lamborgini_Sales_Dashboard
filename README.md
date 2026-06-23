@@ -40,3 +40,4 @@
  Screenshots/Demo:
  
  Show what the dashboard looks like,
+                                 ![Dashboard Preview]()
