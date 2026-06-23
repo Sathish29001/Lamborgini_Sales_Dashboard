@@ -40,4 +40,4 @@
  Screenshots/Demo:
  
  Show what the dashboard looks like,
-                                 ![Dashboard Preview]()
+                                 ![Dashboard Preview](https://github.com/Sathish29001/Lamborgini_Sales_Dashboard/blob/main/Lamborgini%20Sales%20Dashboard.png)
